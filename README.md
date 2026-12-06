@@ -45,7 +45,9 @@ Valara-Board/
 ├── manifest.json       # PWA manifest
 ├── logo.png            # App logo
 ├── vercel.json         # Security & caching headers for Vercel
-├── _headers            # Security & caching headers for Netlify / Cloudflare Pages
+├── _headers            # Security & caching headers for Cloudflare / Netlify
+├── wrangler.jsonc      # Cloudflare Workers Static Assets & observability config
+├── .assetsignore       # Excludes non-public repo/config files from edge assets
 ├── fonts/              # Self-hosted variable WOFF2 fonts & fonts.css
 ├── icons/              # Favicon, Apple Touch Icon & PWA icons
 └── vendor/             # Local React, ReactDOM & htm bundles
@@ -73,8 +75,9 @@ Then open `http://localhost:8080` in your browser.
 
 Valara Board can be deployed directly to any static hosting provider without a build command:
 
+- **Cloudflare Workers (Static Assets):** Pre-configured via `wrangler.jsonc`, `.assetsignore`, and `_headers` (strict file isolation, disabled public preview URLs, full observability, and edge security headers).
 - **Vercel:** Pre-configured via `vercel.json` (CSP, HSTS, `X-Frame-Options`, `Permissions-Policy`, and cache headers).
-- **Netlify / Cloudflare Pages:** Pre-configured via `_headers` with matching security and caching rules.
+- **Netlify:** Pre-configured via `_headers` with matching security and caching rules.
 
 ---
 

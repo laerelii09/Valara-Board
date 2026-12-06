@@ -1,0 +1,11 @@
+# Exclude repository, config, and hidden files from public static assets
+.git
+.gitignore
+.assetsignore
+.wrangler
+README.md
+vercel.json
+wrangler.jsonc
+node_modules
+.DS_Store
+Thumbs.db
