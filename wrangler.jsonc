@@ -3,6 +3,16 @@
   "compatibility_date": "2026-12-07",
   "workers_dev": true,
   "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "valara-board.ch",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.valara-board.ch",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true,
     "head_sampling_rate": 1,
